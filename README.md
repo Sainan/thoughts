@@ -2,6 +2,7 @@
 
 You could call this a blog, but I call it a collection of thoughts.
 
+- [You can do things](08-you-can-do-things.md)
 - [Democracy is dead. Long live democracy.](07-democracy-is-dead-long-live-democracy.md)
 - [Software Copyright: A solution in search of a problem](06-software-copyright-a-solution-in-search-of-a-problem.md)
 - [You don't want equality.](05-you-dont-want-equality.md)
